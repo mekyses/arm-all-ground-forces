@@ -4,7 +4,7 @@ Arm All Ground Forces is a mod for Dropnauts that arms every Ground Forces soldi
 
 ## Installation
 
-1. Download `player_armall_2.zip` from the latest GitHub Release.
+1. Download `player_armall_3.zip` from the latest GitHub Release.
 2. Place the `player.armall` folder in your game's mods directory.
 3. Enable the mod and allow scripts for it.
 
